@@ -58,6 +58,8 @@ I also maintain **[VODKA Ports](https://vodkaports.com/)**: an independent, non-
 
 ## Keeping this current
 
+Full source-verification guide, including the fake-site evidence chain: [Is VODKA Continued safe? Sources and risks explained](https://vodkaports.com/is-vodka-safe/)
+
 Re-check the GTA Hub or CodeFloe release page before each download. "Current" above means the latest release visible in the project's published documentation on the last-verified date. Update the date whenever you re-verify.
 
 ---
