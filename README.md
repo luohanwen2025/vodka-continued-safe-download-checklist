@@ -62,6 +62,3 @@ Full source-verification guide, including the fake-site evidence chain: [Is VODK
 
 Re-check the GTA Hub or CodeFloe release page before each download. "Current" above means the latest release visible in the project's published documentation on the last-verified date. Update the date whenever you re-verify.
 
----
-
-Full source-verification guide, including the fake-site evidence chain: https://vodkaports.com/is-vodka-safe/
