@@ -1,12 +1,12 @@
 # VODKA Continued — Safe Download Checklist
 
-> Last verified: 2026-12-27. This checklist links only to sources named by the project's own README. It hosts nothing.
+> Last verified: 2026-12-30. This checklist links only to sources named by the project's own README. It hosts nothing.
 
 ## Current status
 
 - The original VODKA project stopped after a takedown action; its pages are gone.
 - VODKA Continued is a modified community continuation maintained by ClemEsBot1.
-- Current tracked release: **1.1.2**, tagged December 27, 2026.
+- Current tracked release: **1.1.4**, tagged December 29, 2026.
 - VODKA Continued is licensed GPL-3.0-or-later and requires no paid account.
 - The package contains no game files. You need your own lawfully acquired copy of the Xbox Series title.
 
@@ -48,7 +48,7 @@ If you already ran an unknown installer: disconnect the PC, change passwords fro
 ## What this repository contains
 
 - `README.md`: this checklist.
-- `VERSIONS.md`: release timeline from 1.0.0 to 1.1.2, what each release changed, and update/rollback notes.
+- `VERSIONS.md`: release timeline from 1.0.0 to 1.1.4, what each release changed, and update/rollback notes.
 - `verify.ps1`: Windows PowerShell verifier. Downloads nothing, extracts nothing; compares one archive against `SHA256SUMS.txt`. Exit codes: 0 match, 1 mismatch, 2 usage error or missing file.
 - `verify.sh`: Linux/macOS verifier with the same checks and exit codes.
 
