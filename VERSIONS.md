@@ -1,13 +1,14 @@
-# VODKA Continued: Version Timeline, 1.0.0 to 1.1.2
+# VODKA Continued: Version Timeline, 1.0.0 to 1.1.4
 
-> Last verified: 2026-12-27. Compiled from the project's public README and release notes as summarized by VODKA Ports. Dates before 1.1.2 are known only to the month; 1.1.2 is dated by its release tag.
+> Last verified: 2026-12-30. Compiled from the project's public README and release notes as summarized by VODKA Ports. Dates before 1.1.2 are known only to the month; 1.1.2, 1.1.3 and 1.1.4 are dated by their release tags.
 
 ## Context
 
 - Before December 2026: the original VODKA project shipped 0.9.x compatibility-layer builds for the Xbox Series version of GTA 6.
 - December 22, 2026: VODKA Continued began as a modified community fork maintained by ClemEsBot1, built from the last original release.
 - December 24, 2026: the original project's shutdown was widely discussed after a takedown action; its pages are gone.
-- December 27, 2026: VODKA Continued 1.1.2 was tagged as the current stable release.
+- December 27, 2026: VODKA Continued 1.1.2 and 1.1.3 were both released.
+- December 29, 2026: VODKA Continued 1.1.4 was tagged as the current stable release.
 
 ## Timeline
 
@@ -20,7 +21,17 @@
 | 1.1.2 Beta 1 | Before 1.1.2 | VISE mod packages; AMD device-removed work; Anti-Lag 2 menu test; Max Quality preset; MFG-Unlocker update. | Superseded by 1.1.2. |
 | 1.1.2 Beta 2 | Before 1.1.2 | CPU-bound gains; better CPU-limit advice; more specific crash reports. | Superseded by 1.1.2. |
 | 1.1.2 Beta 3 | Before 1.1.2 | AMD VRAM fix; DLSS frame-generation switch that did not help; presets preserve the frame-generation setting. | Superseded by 1.1.2. |
-| **1.1.2** | **December 27, 2026 (current)** | Lower and more honest VRAM use; fewer freezes; experimental native renderer; clearer crash messages; Resizable BAR setting; warning for unstable NVIDIA 621 drivers. | **Use for new installs; update manually from pre-1.0.0 launchers once.** |
+| **1.1.2** | **December 27, 2026 (previous)** | Lower and more honest VRAM use; fewer freezes; experimental native renderer; clearer crash messages; Resizable BAR setting; warning for unstable NVIDIA 621 drivers. | **Use only to reproduce a 1.1.2 result; new installs should use 1.1.4.** |
+   | 1.1.3 | December 27, 2026 | Released the same day as 1.1.2 and superseded by 1.1.4 two days later; see the GTA Hub release page for its notes. | Only to reproduce a 1.1.3-specific report. |
+   | **1.1.4** | **December 29, 2026 (current)** | Native renderer is the default; the previous path is renamed Legacy and selectable under Renderer; multiplayer has its own page (FasterMP); experimental path tracing stays off by default (`VODKA_PT_FULL=1` to enable); NVIDIA guidance stays on 617.42; first start compiles native shaders and is slower. | **Use for new installs.** From 1.0.0 or later, update in the launcher (Update, then Check for updates). |
+
+## What 1.1.4 changed
+
+- The native renderer is now the default; the previous renderer is renamed Legacy and can be selected under Renderer.
+- Multiplayer has its own page (FasterMP).
+- Experimental path tracing stays off by default; `VODKA_PT_FULL=1` enables it.
+- NVIDIA guidance stays on 617.42; the release page says 621.47 with DLSS frame generation crashes.
+- The first start after updating compiles the native shaders and is slower for a while.
 
 ## What 1.1.2 changed, in detail
 
@@ -33,6 +44,7 @@
 
 ## Update and rollback
 
+- From 1.0.0 or later, update through the launcher (Update, then Check for updates)
 - From 1.0.0 onward, the fork launcher can notify you about later fork versions and install an update when you choose. It checks the download against the published checksum and backs up saves first.
 - Older launchers that still point at the original project will not see the fork reliably; update manually once.
 - The launcher's version menu can return to releases from 1.0.0 onward. To go further back, use the release page manually. Installing an original-project release by hand replaces the fork's changes.
